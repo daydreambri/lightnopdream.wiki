@@ -1,1 +1,1 @@
-Guess this is better than a design folder :3
+Building in linux: g++ -DLINUX src/main.cpp -o bin/Debug/lhp -std=c++11 -Wall -lSDL2
